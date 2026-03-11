@@ -1,0 +1,16 @@
+# Environments
+venv/
+env/
+.env
+.venv
+__pycache__/
+
+# Output and Uploads
+api/temp_uploads/
+*.mp4
+*.mov
+*.avi
+
+# OS files
+.DS_Store
+Thumbs.db
